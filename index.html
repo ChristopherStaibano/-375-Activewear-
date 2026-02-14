@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOIR THREADS</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+body { background: #0f0f0f; color: white; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #000;
+}
+
+.logo { font-size: 24px; font-weight: bold; letter-spacing: 2px; }
+
+.cart-btn {
+  background: white;
+  color: black;
+  padding: 10px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 { font-size: 48px; margin-bottom: 10px; }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 40px;
+}
+
+.product-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.product-card:hover { transform: translateY(-5px); }
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card h3 { margin: 15px 0 5px; }
+
+.price { margin-bottom: 15px; font-size: 18px; }
+
+.buy-btn {
+  display: block;
+  margin: 6px auto;
+  padding: 10px;
+  width: 80%;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.stripe { background: white; color: black; }
+.paypal { background: #ffc439; color: black; }
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #000;
+  margin-top: 40px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NOIR THREADS</div>
+  <a href="#" class="cart-btn">Cart 🛒</a>
+</header>
+
+<section class="hero">
+  <h1>NEW COLLECTION</h1>
+  <p>Minimal. Clean. Powerful.</p>
+</section>
+
+<section class="products">
+
+  <div class="product-card">
+    <img src="https://via.placeholder.com/400x400" alt="Hoodie">
+    <h3>Black Oversized Hoodie</h3>
+    <div class="price">$65</div>
+
+    <!-- Stripe Payment Link -->
+    <a href="https://buy.stripe.com/YOUR_STRIPE_LINK" class="buy-btn stripe" target="_blank">
+      Pay with Card
+    </a>
+
+    <!-- PayPal Button -->
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+      <input type="hidden" name="cmd" value="_s-xclick">
+      <input type="hidden" name="hosted_button_id" value="YOUR_PAYPAL_BUTTON_ID">
+      <input type="submit" value="Pay with PayPal" class="buy-btn paypal">
+    </form>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://via.placeholder.com/400x400" alt="T-Shirt">
+    <h3>Graphic Street Tee</h3>
+    <div class="price">$35</div>
+
+    <a href="https://buy.stripe.com/YOUR_STRIPE_LINK" class="buy-btn stripe" target="_blank">
+      Pay with Card
+    </a>
+
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+      <input type="hidden" name="cmd" value="_s-xclick">
+      <input type="hidden" name="hosted_button_id" value="YOUR_PAYPAL_BUTTON_ID">
+      <input type="submit" value="Pay with PayPal" class="buy-btn paypal">
+    </form>
+
+  </div>
+
+</section>
+
+<footer>
+© 2026 NOIR THREADS — Hosted Free on GitHub Pages
+</footer>
+
+</body>
+</html>
